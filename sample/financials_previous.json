@@ -1,0 +1,82 @@
+[
+  {
+    "sj_div": "IS",
+    "account_nm": "당기순이익",
+    "account_id": "ifrs-full_ProfitLoss",
+    "account_detail": "",
+    "thstrm_amount": "900",
+    "frmtrm_amount": "800"
+  },
+  {
+    "sj_div": "CF",
+    "account_nm": "영업활동현금흐름",
+    "account_id": "ifrs-full_CashFlowsFromUsedInOperatingActivities",
+    "account_detail": "",
+    "thstrm_amount": "1000",
+    "frmtrm_amount": "850"
+  },
+  {
+    "sj_div": "BS",
+    "account_nm": "자산총계",
+    "account_id": "ifrs-full_Assets",
+    "account_detail": "",
+    "thstrm_amount": "9200",
+    "frmtrm_amount": "8500"
+  },
+  {
+    "sj_div": "BS",
+    "account_nm": "비유동부채",
+    "account_id": "ifrs-full_NoncurrentLiabilities",
+    "account_detail": "",
+    "thstrm_amount": "2300",
+    "frmtrm_amount": "2400"
+  },
+  {
+    "sj_div": "BS",
+    "account_nm": "유동자산",
+    "account_id": "ifrs-full_CurrentAssets",
+    "account_detail": "",
+    "thstrm_amount": "3500",
+    "frmtrm_amount": "3200"
+  },
+  {
+    "sj_div": "BS",
+    "account_nm": "유동부채",
+    "account_id": "ifrs-full_CurrentLiabilities",
+    "account_detail": "",
+    "thstrm_amount": "2100",
+    "frmtrm_amount": "2200"
+  },
+  {
+    "sj_div": "BS",
+    "account_nm": "자본금",
+    "account_id": "ifrs-full_IssuedCapital",
+    "account_detail": "",
+    "thstrm_amount": "1000",
+    "frmtrm_amount": "1000"
+  },
+  {
+    "sj_div": "IS",
+    "account_nm": "매출총이익",
+    "account_id": "ifrs-full_GrossProfit",
+    "account_detail": "",
+    "thstrm_amount": "3400",
+    "frmtrm_amount": "3000"
+  },
+  {
+    "sj_div": "IS",
+    "account_nm": "매출액",
+    "account_id": "ifrs-full_Revenue",
+    "account_detail": "",
+    "thstrm_amount": "10500",
+    "frmtrm_amount": "9700"
+  },
+  {
+    "sj_div": "BS",
+    "account_nm": "자본총계",
+    "account_id": "ifrs-full_Equity",
+    "account_detail": "",
+    "thstrm_amount": "5300",
+    "frmtrm_amount": "4800"
+  }
+]

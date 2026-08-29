@@ -1,0 +1,2 @@
+# Only required for live API integrations. Offline demo/tests use stdlib only.
+requests>=2.32,<3

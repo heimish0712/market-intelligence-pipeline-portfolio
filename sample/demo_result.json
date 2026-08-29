@@ -1,0 +1,83 @@
+{
+  "company": {
+    "company_name": "SAMPLE TECH",
+    "corp_code": "00000000",
+    "stock_code": "000000"
+  },
+  "fundamentals": {
+    "score": 8,
+    "available_criteria": 9,
+    "criteria": {
+      "positive_net_income": true,
+      "positive_operating_cash_flow": true,
+      "roa_improved": true,
+      "cash_flow_exceeds_net_income": true,
+      "leverage_improved": true,
+      "current_ratio_improved": false,
+      "no_issued_capital_increase": true,
+      "gross_margin_improved": true,
+      "asset_turnover_improved": true
+    },
+    "ratios": {
+      "roa_current": 0.125,
+      "roa_previous": 0.1016949152542373,
+      "leverage_current": 0.2,
+      "leverage_previous": 0.25,
+      "current_ratio_current": 1.6,
+      "current_ratio_previous": 1.6666666666666667,
+      "gross_margin_current": 0.35,
+      "gross_margin_previous": 0.3238095238095238,
+      "asset_turnover_current": 1.25,
+      "asset_turnover_previous": 1.1864406779661016
+    }
+  },
+  "market": {
+    "close": 120.0,
+    "sma20": 113.1,
+    "price_gap_to_sma20_pct": 6.100795755968176,
+    "obv": 17450.0,
+    "obv_rising": true,
+    "mfi14": 71.01822125241445,
+    "rsi14": 78.94736842105263,
+    "volume_oscillator_pct": 21.367521367521366
+  },
+  "disclosure_risks": [
+    {
+      "event_type": "EQUITY_ISSUANCE",
+      "risk_level": "HIGH",
+      "report_name": "전환사채권발행결정",
+      "receipt_date": "20260510",
+      "receipt_no": "202605100001"
+    },
+    {
+      "event_type": "SHARE_PLEDGE",
+      "risk_level": "MEDIUM",
+      "report_name": "최대주주등의 주식담보제공 계약 체결",
+      "receipt_date": "20260512",
+      "receipt_no": "202605120002"
+    }
+  ],
+  "data_quality": {
+    "financial_source": "CFS",
+    "fallback_used": false,
+    "cache_hit": false,
+    "missing_metrics": [],
+    "warnings": [],
+    "matched_accounts": {
+      "net_income": "당기순이익",
+      "operating_cash_flow": "영업활동현금흐름",
+      "total_assets": "자산총계",
+      "noncurrent_liabilities": "비유동부채",
+      "current_assets": "유동자산",
+      "current_liabilities": "유동부채",
+      "issued_capital": "자본금",
+      "gross_profit": "매출총이익",
+      "revenue": "매출액",
+      "total_equity": "자본총계"
+    }
+  },
+  "metadata": {
+    "mode": "offline-demo",
+    "fixture": "synthetic"
+  }
+}
